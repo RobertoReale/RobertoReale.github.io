@@ -66,6 +66,7 @@ const CONFIG = {
     fileUrl: '/cv.pdf',
   },
   skills: [
+    'Assembly',
     'Astro',
     'Bash',
     'Batchfile',
@@ -78,6 +79,7 @@ const CONFIG = {
     'JavaScript',
     'LaTeX',
     'Linux',
+    'Lua',
     'Mako',
     'MATLAB',
     'MDX',
