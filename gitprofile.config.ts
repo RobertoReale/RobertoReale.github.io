@@ -71,6 +71,7 @@ const CONFIG = {
     'Bash',
     'Batchfile',
     'C',
+    'C#',
     'CSS',
     'Docker',
     'Dockerfile',
