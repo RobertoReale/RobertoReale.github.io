@@ -26,7 +26,7 @@ const CONFIG = {
       },
       manual: {
         // Properties for manually specifying projects
-        projects: ['RobertoReale/phasekit', 'RobertoReale/pr-watcher', 'RobertoReale/polimi-oracle-kaggle-2026', 'RobertoReale/Voice-Message-Transcriber', 'RobertoReale/real-estate-search', 'RobertoReale/polimi-manifesti-orari-aule'], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
+        projects: ['RobertoReale/phasekit', 'RobertoReale/polimi-oracle-kaggle-2026', 'RobertoReale/Voice-Message-Transcriber', 'RobertoReale/real-estate-search', 'RobertoReale/polimi-manifesti-orari-aule'], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
       },
     },
     external: {
