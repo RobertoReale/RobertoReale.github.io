@@ -77,6 +77,7 @@ const CONFIG = {
     'Dockerfile',
     'Git',
     'HTML',
+    'Java',
     'JavaScript',
     'LaTeX',
     'Linux',
