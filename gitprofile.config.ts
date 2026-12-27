@@ -141,7 +141,7 @@ const CONFIG = {
     limit: 3, // How many articles to display. Max is 10.
   },
   googleAnalytics: {
-    id: 'G-6HQ9BK2K1K', // GA3 tracking id/GA4 tag id UA-XXXXXXXXX-X | G-XXXXXXXXXX
+    id: '', // empty on purpose: a script loaded here could read what the other pages at this address keep in the browser
   },
   // Track visitor interaction and behavior. https://www.hotjar.com
   hotjar: {
