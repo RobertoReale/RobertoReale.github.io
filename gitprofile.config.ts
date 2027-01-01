@@ -82,6 +82,7 @@ const CONFIG = {
     'LaTeX',
     'Linux',
     'Lua',
+    'Makefile',
     'Mako',
     'MATLAB',
     'MDX',
